@@ -1,0 +1,84 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.contenedor{
+    width: 90%;
+    margin: auto;
+}
+
+.contenedor_navbar{
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor_logo{
+    width: 30%;
+    text-align: center;
+}
+
+.contenedor_logo img{
+    width: 100px;
+}
+
+.navbar{
+    width: 70%;
+}
+
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+}
+.navbar ul li{
+    list-style: none;
+}
+.navbar ul li a{
+    text-decoration: none;
+    font-weight: 700;
+    color: blueviolet;
+}
+
+.navbar ul li a:hover{
+    color: #009688;
+}
+
+
+/* Contenededor hero */
+.contenedor_principal{
+    background: #009688;
+    text-align: center;
+    color: #fff;
+}
+
+.contenedor_hero img {
+    width: 100%;
+}
+
+.contenedor_descripcion {
+    padding: 20px;
+}
+
+.contenedor_descripcion p{
+    padding: 20px;
+}
+
+.contenedor_video{
+    padding-bottom:  50px;
+    width: 100%;
+}
+
+
+.video{
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    max-width: 90%;
+}
+
+footer p{
+    text-align: center;
+    color: #009688;
+}
+
+
